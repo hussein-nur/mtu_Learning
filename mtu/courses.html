@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTU eLearning | My Courses</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="mtu_logo_bg.jpg" alt="MTU logo" class="brand-logo" />
+        <span class="brand-text">MTU eLearning</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="courses.html" class="nav-link active">My courses</a>
+        <a href="announcements.html" class="nav-link">Announcements</a>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu">
+        <nav class="mobile-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="dashboard.html" class="nav-link">Dashboard</a>
+          <a href="courses.html" class="nav-link active">My courses</a>
+          <a href="announcements.html" class="nav-link">Announcements</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+       <!-- <button class="icon-button" title="Notifications"></button> -->
+        <button class="icon-button mobile-menu-toggle" data-toggle="mobile-menu" title="Mobile view">📱</button>
+        <a href="login.html" class="small-button">Logout</a>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="section-title-row">
+      <div>
+        <h1>My courses</h1>
+        <p class="subheading">Course overview</p>
+      </div>
+      <a href="course.html" class="primary-button">Add new course</a>
+    </div>
+
+    <div class="filter-row">
+      <div class="dropdown" data-dropdown="status-dropdown">
+        <button class="dropdown-button" data-toggle="status-dropdown">Status: All ▾</button>
+        <div class="dropdown-menu" id="status-dropdown">
+          <button class="dropdown-item">All</button>
+          <button class="dropdown-item">In progress</button>
+          <button class="dropdown-item">Completed</button>
+          <button class="dropdown-item">Future</button>
+        </div>
+      </div>
+      <input id="courseSearch" class="search-input" type="search" placeholder="Search courses" aria-label="Search courses" />
+      <div class="dropdown" data-dropdown="sort-dropdown">
+        <button class="dropdown-button" data-toggle="sort-dropdown">Sort by name ▾</button>
+        <div class="dropdown-menu" id="sort-dropdown">
+          <button class="dropdown-item">Course name</button>
+          <button class="dropdown-item">Progress</button>
+          <button class="dropdown-item">Last updated</button>
+        </div>
+      </div>
+      <div class="dropdown" data-dropdown="view-dropdown">
+        <button class="dropdown-button" data-toggle="view-dropdown">Card view ▾</button>
+        <div class="dropdown-menu" id="view-dropdown">
+          <button class="dropdown-item" data-view="card">Card view</button>
+          <button class="dropdown-item" data-view="list">List view</button>
+          <button class="dropdown-item" data-view="summary">Summary view</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+      <article class="course-card" data-title="Mock Exam">
+        <div class="course-image"></div>
+        <div class="course-body">
+          <h3>Mock Exam</h3>
+          <p>Grade 12 • 1 item remaining</p>
+          <div class="course-meta">
+            <span class="badge-pill">In progress</span>
+            <span class="badge-pill badge-soft">Math</span>
+          </div>
+          <a href="course.html" class="text-link">Open course</a>
+        </div>
+      </article>
+      <article class="course-card" data-title="Mathematics Social">
+        <div class="course-image course-image-alt"></div>
+        <div class="course-body">
+          <h3>Mathematics Social</h3>
+          <p>Grade 12 • 5 assignments</p>
+          <div class="course-meta">
+            <span class="badge-pill">Open</span>
+            <span class="badge-pill badge-soft">Math</span>
+          </div>
+          <a href="course.html" class="text-link">Open course</a>
+        </div>
+      </article>
+      <article class="course-card" data-title="Chemistry Natural">
+        <div class="course-image course-image-alt-2"></div>
+        <div class="course-body">
+          <h3>Chemistry Natural</h3>
+          <p>Grade 12 • 2 upcoming labs</p>
+          <div class="course-meta">
+            <span class="badge-pill">Open</span>
+            <span class="badge-pill badge-soft">Science</span>
+          </div>
+          <a href="course.html" class="text-link">Open course</a>
+        </div>
+      </article>
+      <article class="course-card" data-title="English Both Stream">
+        <div class="course-image course-image-alt-3"></div>
+        <div class="course-body">
+          <h3>English Both Stream</h3>
+          <p>Grade 12 • 3 tasks left</p>
+          <div class="course-meta">
+            <span class="badge-pill">Open</span>
+            <span class="badge-pill badge-soft">Language</span>
+          </div>
+          <a href="course.html" class="text-link">Open course</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>You are logged in as <strong>Hussein Nurye</strong></p>
+    <p>© 2026 Mizan-Tepi University. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

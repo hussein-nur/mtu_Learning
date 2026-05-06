@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MTU eLearning | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+       <img src="mtu_logo_bg.jpg" alt="MTU logo" class="brand-logo" />
+        <span class="brand-text">MTU eLearning</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="dashboard.html" class="nav-link active">Dashboard</a>
+        <a href="courses.html" class="nav-link">My courses</a>
+        <a href="announcements.html" class="nav-link">Announcements</a>
+      </nav>
+      <div id="mobile-menu" class="mobile-menu">
+        <nav class="mobile-nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="dashboard.html" class="nav-link active">Dashboard</a>
+          <a href="courses.html" class="nav-link">My courses</a>
+          <a href="announcements.html" class="nav-link">Announcements</a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <!-- <button class="icon-button" title="Notifications"></button> -->
+        <button class="icon-button mobile-menu-toggle" data-toggle="mobile-menu" title="Mobile view">📱</button>
+        <a href="login.html" class="small-button">Logout</a>
+    </div>
+  </header>
+
+  <main class="page-grid">
+    <aside class="side-panel">
+      <div class="panel-title">Student menu</div>
+      <ul class="side-menu">
+        <li class="side-item active">Dashboard</li>
+        <li class="side-item">My courses</li>
+        <li class="side-item">Announcements</li>
+        <li class="side-item">Calendar</li>
+      </ul>
+      <div class="side-section">
+        <p class="side-section-title">Current stream</p>
+        <p>Natural and Social Stream</p>
+        <p class="badge-pill">Grade 12 Student</p>
+      </div>
+    </aside>
+
+    <section class="page-container">
+      <div class="section-title-row">
+        <h1>Dashboard</h1>
+        <a href="courses.html" class="text-link">View courses</a>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Active courses</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Upcoming sessions</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">6</span>
+          <span class="stat-label">Assignments due</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">82%</span>
+          <span class="stat-label">Average grade</span>
+        </article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="info-card">
+          <h3>Welcome back, Hussein</h3>
+          <p>Start by reviewing your assignments and checking the latest announcement from your instructor.</p>
+        </article>
+        <article class="info-card notice-card">
+          <h3>Exam notice</h3>
+          <p>Mock exam results will be published on 10 May 2018. Keep studying and review your previous quizzes.</p>
+        </article>
+      </div>
+
+      <section class="section-block">
+        <div class="section-title-row">
+          <h2>Upcoming deadlines</h2>
+          <a href="courses.html" class="text-link">Manage tasks</a>
+        </div>
+        <div class="task-list">
+          <article class="task-card">
+            <h3>Mathematics Social Exam</h3>
+            <p>Due 8 May 2018 • 30 mins</p>
+          </article>
+          <article class="task-card">
+            <h3>Chemistry Practical report</h3>
+            <p>Due 10 May 2018 • In progress</p>
+          </article>
+          <article class="task-card">
+            <h3>English literature summary</h3>
+            <p>Due 12 May 2018 • Not started</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-title-row">
+          <h2>Calendar</h2>
+          <button class="primary-button">New event</button>
+        </div>
+        <div class="calendar">
+          <div class="calendar-grid">
+            <div class="calendar-day">Mon</div>
+            <div class="calendar-day">Tue</div>
+            <div class="calendar-day">Wed</div>
+            <div class="calendar-day">Thu</div>
+            <div class="calendar-day">Fri</div>
+            <div class="calendar-day">Sat</div>
+            <div class="calendar-day">Sun</div>
+            <div class="calendar-cell"></div>
+            <div class="calendar-cell"></div>
+            <div class="calendar-cell"></div>
+            <div class="calendar-cell"></div>
+            <div class="calendar-cell">1</div>
+            <div class="calendar-cell">2</div>
+            <div class="calendar-cell highlight">3<div class="event-dot">Chemistry</div></div>
+            <div class="calendar-cell">4</div>
+            <div class="calendar-cell">5<div class="event-dot">English</div></div>
+            <div class="calendar-cell">6</div>
+            <div class="calendar-cell">7<div class="event-dot">Math</div></div>
+            <div class="calendar-cell">8</div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>You are logged in as <strong>Hussein Nurye</strong></p>
+    <p> &copy; 2026 Mizan-Tepi University. All Rights Reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
